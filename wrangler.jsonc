@@ -1,0 +1,7 @@
+{
+  // Deploys to https://llm-proxy-demo.<your-subdomain>.workers.dev
+  // No routes / custom_domains here on purpose.
+  "name": "llm-proxy-demo",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01"
+}
